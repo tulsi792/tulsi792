@@ -39,7 +39,7 @@ google colab
 
 ## 🚀 Projects
 
-Projects are on the way. Check my pinned repositories above for the latest.
+Projects are on the way. 
 
 ---
 
