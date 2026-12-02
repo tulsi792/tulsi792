@@ -1,6 +1,8 @@
 Hi, I'm Tulsi 👋
 
 **IT Engineering Student | Cybersecurity Enthusiast**
+
+
 *Learning. Building. Securing.*
 
 ---
@@ -46,4 +48,4 @@ Projects are on the way.
 ## 🤝 Let's Connect
 
 - 📧 [tulsidamor132@gmail.com](mailto:tulsidamor132@gmail.com)
-- 📧 [linkedin :]
+- 📧 [linkedin : www.linkedin.com/in/tulsi-damor-6021bb337]
